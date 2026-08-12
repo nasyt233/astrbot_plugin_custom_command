@@ -1,0 +1,2 @@
+# astrbot_plugin_custom_command
+一个支持网页自定义命令输出的astrbot插件
